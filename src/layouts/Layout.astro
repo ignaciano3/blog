@@ -1,6 +1,6 @@
 ---
-import Head from "./Head.astro";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts.ts";
+import BaseHead from "./BaseHead.astro";
 
 interface Props {
 	title?: string;
@@ -12,7 +12,9 @@ const { title = SITE_TITLE, description = SITE_DESCRIPTION } = Astro.props;
 
 <!doctype html>
 <html lang="es">
-	<Head {title} {description} />
+	<head>
+		<BaseHead {title} {description} />
+	</head>
 	<body>
 		<slot />
 	</body>
