@@ -13,27 +13,58 @@ const { title, description, pubDate, updatedDate, author } = Astro.props;
 <html lang="es">
     <head>
         <BaseHead {title} {description} />
-        <style></style>
+        <style>
+            .prose {
+                width: 720px;
+                max-width: calc(100% - 2em);
+                color: var(--gray-dark);
+                padding: 1em;
+                line-height: 1.75;
+            }
+
+            .prose h1 {
+                color: black;
+            }
+
+            .title {
+                margin-bottom: 2em;
+                text-align: center;
+                line-height: 1.5;
+            }
+
+            .date {
+                color: var(--gray-light);
+            }
+
+            .last-update-date {
+                font-style: italic;
+            }
+        </style>
     </head>
     <body>
         <BaseBody>
             <article class="prose">
                 <div class="title">
                     <h1>{title}</h1>
-                    <FormattedDate date={pubDate} />
-                    {
-                        updatedDate && (
-                            <div class="last-update-date">
-                                Actualizado:{" "}
-                                <FormattedDate date={updatedDate} />
-                            </div>
-                        )
-                    }
+                    <div class="date">
+                        <FormattedDate date={pubDate} />
+                        {
+                            updatedDate && (
+                                <div class="last-update-date">
+                                    Actualizado:{" "}
+                                    <FormattedDate date={updatedDate} />
+                                </div>
+                            )
+                        }
+                    </div>
                     <p>Autor: {author}</p>
                     <hr />
                 </div>
                 <slot />
             </article>
+            <a href="/blog">
+                Ver otros posts
+            </a>
         </BaseBody>
     </body>
 </html>

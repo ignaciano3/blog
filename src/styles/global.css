@@ -1,3 +1,8 @@
+:root {
+    --gray-light: #71757d;
+    --gray-dark: #41495a;
+}
+
 body {
     font-family: var(--font-exo);
 	margin: 0;
