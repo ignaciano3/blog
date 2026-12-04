@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from "astro:content";
+import FormattedDate from "../components/FormattedDate.astro";
+import BaseBody from "./BaseBody.astro";
+import BaseHead from "./BaseHead.astro";
+
+type Props = CollectionEntry<"blog">["data"];
+
+const { title, description, pubDate, updatedDate, author } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+    <head>
+        <BaseHead {title} {description} />
+        <style></style>
+    </head>
+    <body>
+        <BaseBody>
+            <article class="prose">
+                <div class="title">
+                    <h1>{title}</h1>
+                    <FormattedDate date={pubDate} />
+                    {
+                        updatedDate && (
+                            <div class="last-update-date">
+                                Actualizado:{" "}
+                                <FormattedDate date={updatedDate} />
+                            </div>
+                        )
+                    }
+                    <p>Autor: {author}</p>
+                    <hr />
+                </div>
+                <slot />
+            </article>
+        </BaseBody>
+    </body>
+</html>
