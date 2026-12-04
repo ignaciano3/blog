@@ -8,7 +8,7 @@ Una IA diseñada a tu medida que **automatiza tus trabajos manuales**, **evita p
 
 ## Es totalmente posible
 
-Existen varios modelos Open Source que uno puede hostear en servidores propios como un Nvidia DGX Spark, una Mac Mini o una laptop vieja que ya no utilizas. Los LLM Open Source son bastante buenos y capaces pero hay que aclarar: **no están a la altura de los de Claude, Google o Open AI.**. 
+Existen varios modelos Open Source que uno puede hostear en servidores propios como un Nvidia DGX Spark, una Mac Mini o una laptop vieja que ya no utilizas. Los LLM Open Source son bastante buenos y capaces pero hay que aclarar: **no están a la altura de los de Claude, Google o Open AI.**
 
 Existen casos como el de Revolout que cambiaron todas las suscripciones de Claude por modelos self-hosteados de GLM con un éxito notable.
 
