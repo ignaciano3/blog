@@ -43,3 +43,8 @@ No lo tendría simplemente por ahorrarme los 20 USD de la suscripción ya que es
 - Si la tarea que querés automatizar es del estilo: si A entonces B, probá utilizando n8n o similar.
 - Si no es así entonces no se puede automatizar, quizás si una parte (volvé a la linea anterior) y otra con intervención humana.
 - Si querés una IA que te ayude a programar, si no estás en una empresa gigante, quedate con las suscripciones que te va a salir mucho más barato.
+
+# Referencia
+
+https://daily.dev/posts/revolut-moves-about-2-000-engineers-to-self-hosted-glm-for-coding-xv3uxpqtr
+https://akamas.io/resources/self-hosted-llm-tuning-revolut/
